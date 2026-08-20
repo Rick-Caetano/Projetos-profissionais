@@ -106,4 +106,4 @@ Projetos que também fizeram parte do dia a dia, mas sem registro fotográfico.
 
 ---
 
-**Stack usada nos projetos acima:** Python, integração com sistemas MES, bancos de dados, dashboards web, visão computacional e automação industrial (CLPs, robôs colaborativos, sensores).
+**Stack usada nos projetos acima:** Python, javascript, LUA, C++, low-code, integração com sistemas MES, bancos de dados mysql e Microsoft SQL server, dashboards web, sistema de visão computacional e automação industrial (robôs colaborativos, sensores, elétrica, eletronica) e muito mais.
